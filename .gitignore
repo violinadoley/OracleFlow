@@ -1,0 +1,41 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node / Next.js frontend
+node_modules/
+**/node_modules/
+.next/
+.turbo/
+dist/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env / secrets
+.env
+.env.*.local
+.env.local
+Linera/frontend/.env.local
+
+# Rust / Cargo
+target/
+**/target/
+Cargo.lock
+linera-protocol/**/Cargo.lock
+
+# Linera local network artifacts (temp dirs under /var/folders stay outside repo)
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+
